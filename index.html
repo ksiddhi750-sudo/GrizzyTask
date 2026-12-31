@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grizzy's To-Do List</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1>Grizzy's Task</h1>
+
+  <div class="form">
+    <input type="text" id="title" placeholder="Task Title"/>
+    <input type="date" id="date"/>
+    <input type="time" id="time"/>
+    <input type="text" id="duration" placeholder="Duration"/>
+    <textarea id="comment" placeholder="Comment"></textarea>
+    <button id="addTask">Add Task</button>
+  </div>
+
+  <input type="text" id="searchInput" placeholder="Search tasks..."/>
+
+  <div id="taskList" class="grid"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
